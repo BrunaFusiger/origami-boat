@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Origami boat intro</title>
+    <script>
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        document.documentElement.classList.add('origami-intro')
+      }
+    </script>
+    <link rel="stylesheet" href="/src/demo/demo.css" />
+  </head>
+  <body>
+    <canvas id="paper" class="paper" aria-hidden="true"></canvas>
+
+    <main id="content" class="content">
+      <p class="eyebrow">origami-boat</p>
+      <h1>A paper boat sails in, unfolds, and becomes the page.</h1>
+      <p>
+        This is the demo page. The boat is three.js, the sheet behind this text is a plain WebGL
+        shader, and the two meet when the paper lands.
+      </p>
+      <p class="links">
+        <button type="button" id="replay">Play it again</button>
+        <a href="/lab.html">Open the lab</a>
+      </p>
+    </main>
+
+    <canvas id="intro" class="intro" aria-hidden="true"></canvas>
+    <button type="button" id="skip" class="skip" hidden>Skip intro</button>
+
+    <script type="module" src="/src/demo/main.ts"></script>
+  </body>
+</html>
