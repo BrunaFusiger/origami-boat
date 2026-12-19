@@ -2,8 +2,6 @@
 
 A paper boat sails onto the screen, unfolds back into a flat sheet, and lands as the background of your page. The creases it leaves behind stay on the paper.
 
-I built this for the intro of my portfolio, [fusiger.ch](https://fusiger.ch). This repo has the animation itself and the lab I used to tune it, so you can make it look the way you want and drop it into your own site.
-
 ![The intro playing: the boat sails in, unfolds and lands as the page](docs/screenshots/intro.gif)
 
 | Sailing in | Unfolding | Opening up |
